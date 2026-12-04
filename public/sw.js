@@ -1,7 +1,7 @@
 // BD Buddy Service Worker — minimal, cache-only for offline fallback
 // Never intercepts API calls, scripts, or styles
 
-const CACHE_NAME = 'bdu-portal-v3';
+const CACHE_NAME = 'bdu-portal-v4';
 const OFFLINE_ASSETS = [
   '/',
   '/index.html',

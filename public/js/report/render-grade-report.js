@@ -101,7 +101,7 @@
       const reg = this.currentRegistration();
       if (!reg || !reg.semester) return [];
       const all = this.reportData.courses || [];
-      const found = all.find(c => c.semester === reg.semester);
+      const found = all.find(c => c.semester === reg.semester && c.acYear === reg.acYear);
       return (found && found.courses) ? found.courses : [];
     },
 

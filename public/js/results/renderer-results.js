@@ -42,7 +42,7 @@ const ResultsRenderer = {
   renderSemester(reg, data) {
     const container = document.getElementById('results-content');
     const semClass = this.currentSemester === 0 ? 'semester-1' : 'semester-2';
-    const semCourses = data.courses?.find(c => c.semester === reg.semester);
+    const semCourses = data.courses?.find(c => c.semester === reg.semester && c.acYear === reg.acYear);
     
     let html = `
       <div class="semester-block ${semClass}">

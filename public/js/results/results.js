@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let toggleHtml = '';
     regs.forEach(function(reg, index) {
       toggleHtml += '<button class="toggle-btn ' + (index === currentSemester ? 'active' : '') + '" onclick="switchSemester(' + index + ')">' +
-        'Semester ' + reg.semester + '</button>';
+        'Semester ' + reg.semester + ' (' + reg.acYear + ')</button>';
     });
     toggleContainer.innerHTML = toggleHtml;
   }
@@ -46,13 +46,13 @@ document.addEventListener('DOMContentLoaded', function() {
     const reg = regs[index];
     if (!reg) return;
     
-    const semCourses = courses.find(function(c) { return c.semester === reg.semester; });
+    const semCourses = courses.find(function(c) { return c.semester === reg.semester && c.acYear === reg.acYear; });
     
     const gpaHtml = reg.sgpa || '—';
     const cgpaHtml = reg.cgpa || '—';
     const gpaClass = reg.sgpa ? 'has-gpa' : 'no-gpa';
     
-    const semCredits = semCourses?.courses?.reduce(function(sum, c) { return sum + c.credit; }, 0) || 0;
+    const semCredits = semCourses?.courses?.reduce(function(sum, c) { return sum + (parseFloat(c.credit) || 0); }, 0) || 0;
     
     let coursesHtml = '';
     if (semCourses && semCourses.courses) {
