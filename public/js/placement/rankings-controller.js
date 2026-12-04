@@ -28,6 +28,7 @@
         window.location.hash = tab;
       }
 
+      // Render rankings data if either Priorities or Rankings tab is opened
       if ((tab === 'rankings' || tab === 'priorities') && !window.RankingsController.rendered) {
         window.RankingsController.render();
       }
