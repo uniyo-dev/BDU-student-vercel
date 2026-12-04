@@ -6,13 +6,32 @@
   // ============================================================
   function getTabFromHash() {
     const h = window.location.hash.replace('#', '');
-    return (h === 'rankings') ? 'rankings' : 'departments';
+    return (h === 'rankings' || h === 'priorities') ? h : 'departments';
   }
 
   function switchTab(tab) {
-    // Update buttons
-    document.querySelectorAll('.tab-switch-btn').forEach(function(b) {
-      b.classList.toggle('active', b.dataset.tab === tab);
+      document.querySelectorAll('.tab-switch-btn').forEach(function(b) {
+        b.classList.toggle('active', b.dataset.tab === tab);
+      });
+      const deptSection = document.getElementById('tab-departments');
+      const rankSection = document.getElementById('tab-rankings');
+      const prioSection = document.getElementById('tab-priorities');
+      if (!deptSection || !rankSection || !prioSection) return;
+      
+      deptSection.style.display = (tab === 'departments') ? '' : 'none';
+      prioSection.style.display = (tab === 'priorities') ? '' : 'none';
+      rankSection.style.display = (tab === 'rankings') ? '' : 'none';
+
+      if (history.replaceState) {
+        history.replaceState(null, '', '#' + tab);
+      } else {
+        window.location.hash = tab;
+      }
+
+      // Render rankings data if either Priorities or Rankings tab is opened
+      if ((tab === 'rankings' || tab === 'priorities') && !window.RankingsController.rendered) {
+        window.RankingsController.render();
+      }
     });
     // Show/hide content
     const deptSection = document.getElementById('tab-departments');

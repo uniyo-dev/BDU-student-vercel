@@ -39,6 +39,12 @@
       </svg>
       Departments
     </button>
+    <button class="tab-switch-btn" data-tab="priorities" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="vertical-align:-3px;margin-right:6px;">
+        <path d="M3 21h18M3 10h18M5 10v11M9 10v11M15 10v11M19 10v11M12 2L2 7h20L12 2z"/>
+      </svg>
+      Priorities
+    </button>
     <button class="tab-switch-btn" data-tab="rankings" type="button">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="vertical-align:-3px;margin-right:6px;">
         <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
@@ -68,12 +74,20 @@
   <div class="pagination" id="pagination"></div>
   </div><!-- /tab-departments -->
 
+  
+  <!-- ============ PRIORITIES TAB ============ -->
+  <div id="tab-priorities" class="tab-content" style="display:none;">
+    <div class="rankings-content">
+      <div id="priority-section"></div>
+    </div>
+  </div>
+
   <!-- ============ RANKINGS TAB ============ -->
   <div id="tab-rankings" class="tab-content" style="display:none;">
     <div class="rankings-content">
       <div id="position-section"></div>
       <div id="leaderboard-section"></div>
-      <div id="priority-section"></div>
+      
       <div id="criteria-section"></div>
 
       <div class="refresh-wrap">
