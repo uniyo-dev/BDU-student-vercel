@@ -129,3 +129,23 @@
   font-size: 14px; font-weight: 700; color: var(--text-2);
   margin-bottom: 12px; padding: 0 4px;
 }
+
+
+/* === FIX: Horizontal Scrollable Tabs === */
+.semester-toggle {
+  display: flex !important;
+  flex-wrap: nowrap !important; /* Forces horizontal layout */
+  overflow-x: auto !important;
+  gap: 10px !important;
+  padding: 12px 16px !important;
+  scrollbar-width: none; /* Hide scrollbar Firefox */
+  -webkit-overflow-scrolling: touch;
+}
+.semester-toggle::-webkit-scrollbar {
+  display: none; /* Hide scrollbar Chrome/Safari */
+}
+.toggle-btn {
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
+

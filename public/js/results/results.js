@@ -40,6 +40,9 @@ document.addEventListener('DOMContentLoaded', function() {
         'Semester ' + reg.semester + ' (' + reg.acYear + ')</button>';
     });
     toggleContainer.innerHTML = toggleHtml;
+    // Auto-scroll so the active tab is visible
+    const activeBtn = toggleContainer.querySelector('.active');
+    if (activeBtn) activeBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
   }
   
   function renderSemester(index) {
