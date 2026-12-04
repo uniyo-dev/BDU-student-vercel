@@ -322,32 +322,9 @@ document.addEventListener('DOMContentLoaded', function() {
   };
   
   // Add real placement criteria
-  function renderCriteria() {
-    const criteria = placement.criteria || [];
     
-    if (criteria.length > 0) {
-      let criteriaHtml = '<div class="criteria-box">';
-      criteriaHtml += '<div class="criteria-box-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>Placement Criteria (Official)</div>';
-      
-      criteria.forEach(function(c) {
-        criteriaHtml += '<div class="criteria-box-row">';
-        criteriaHtml += '<span class="criteria-box-name">' + c.name + '</span>';
-        criteriaHtml += '<span class="criteria-box-value">' + c.percent + '%</span>';
-        criteriaHtml += '</div>';
-      });
-      
-      criteriaHtml += '</div>';
-      
-      // Insert after pagination
-      const pagination = document.getElementById('pagination');
-      if (pagination) {
-        pagination.insertAdjacentHTML('afterend', criteriaHtml);
-      }
-    }
-  }
-  
   // Initial render
   renderTabs();
   render();
-  renderCriteria();
+  
 });
