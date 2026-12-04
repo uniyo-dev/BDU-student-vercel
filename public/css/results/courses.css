@@ -1,0 +1,197 @@
+/* ===== COURSE STYLES - COMPREHENSIVE ===== */
+
+.course-list {
+  padding: 0 20px 16px;
+}
+
+.course-section-title {
+  padding: 0 20px 8px;
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.course-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border-light);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  border-radius: 12px;
+}
+
+.course-row:hover {
+  background: var(--body-bg);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  transform: translateX(4px);
+}
+
+.course-row:last-child {
+  border-bottom: none;
+}
+
+.course-info {
+  flex: 1;
+  min-width: 0;
+  padding-right: 12px;
+}
+
+.course-info .cname {
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.course-info .ccode {
+  font-size: 11px;
+  color: var(--text-2);
+  font-weight: 500;
+  display: inline-block;
+  background: var(--bg-elevated);
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-top: 4px;
+}
+
+.course-info .cred {
+  font-size: 11px;
+  color: var(--text-2);
+  margin-left: 8px;
+}
+
+.course-grade {
+  text-align: right;
+  min-width: 90px;
+}
+
+.course-grade .score {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 14px;
+}
+
+.course-grade .letter {
+  background: var(--success);
+  color: white;
+  border-radius: 40px;
+  font-size: 11px;
+  padding: 3px 10px;
+  font-weight: 700;
+  margin-left: 4px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  min-width: 30px;
+  text-align: center;
+}
+
+.course-grade .letter:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 12px rgba(31, 139, 76, 0.4);
+}
+
+.course-grade .letter.incomplete {
+  background: var(--text-muted);
+}
+
+.course-grade .pts {
+  font-size: 11px;
+  color: var(--text-2);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* Grade Colors */
+.grade-badge {
+  padding: 4px 12px;
+  border-radius: 40px;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.grade-badge:hover {
+  transform: scale(1.1);
+}
+
+.grade-A { background: var(--grade-A-bg); color: var(--grade-A-color); }
+.grade-A-plus { background: var(--grade-A-bg); color: var(--grade-A-color); }
+.grade-B { background: var(--grade-B-bg); color: var(--grade-B-color); }
+.grade-B-plus { background: var(--grade-B-bg); color: var(--grade-B-color); }
+.grade-C { background: var(--grade-C-bg); color: var(--grade-C-color); }
+.grade-C-plus { background: var(--grade-C-bg); color: var(--grade-C-color); }
+.grade-D { background: var(--grade-D-bg); color: var(--grade-D-color); }
+.grade-F { background: var(--grade-F-bg); color: var(--grade-F-color); }
+.grade-P { background: var(--grade-P-bg); color: var(--grade-P-color); }
+
+/* Course Status */
+.course-status {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 40px;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.course-status.normal { background: var(--success-bg); color: var(--success); }
+.course-status.repeat { background: var(--warning-bg); color: var(--warning); }
+.course-status.incomplete { background: var(--danger-bg); color: var(--danger); }
+
+/* ===== JS-generated content classes ===== */
+.course-points {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.course-percentage {
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--text-1);
+}
+
+.course-score-wrap {
+  text-align: right;
+}
+
+.course-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.gpa-credit-hours {
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.btn-print-report {
+  width: 100%;
+  padding: 14px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: background 0.2s ease;
+  font-family: inherit;
+}
+.btn-print-report:hover { background: var(--primary-hover); }
+.btn-print-report svg {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+}

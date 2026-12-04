@@ -1,0 +1,61 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Backups (all variants)
+*.bak
+*.bak-*
+*.bak1
+*.bak2
+*.bak3
+*.bak4
+*.bak5
+
+# Test & Debug scripts (local only)
+test-*.js
+debug*.js
+diagnostic*.js
+verify-credentials.js
+server-*.js
+*.py
+!scripts/
+!scripts/*.py
+
+# Old data
+grade-report-data.json
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Build
+dist/
+build/
+
+# Temp
+tmp/
+temp/
+
+# Unused library
+public/js/lib/
+
+# Python cache
+__pycache__/
+*.pyc

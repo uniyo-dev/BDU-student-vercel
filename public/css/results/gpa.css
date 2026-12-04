@@ -1,0 +1,250 @@
+/* ===== GPA STYLES - ULTRA COMPREHENSIVE ===== */
+
+/* GPA Grid Layout */
+.gpa-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+/* GPA Card Base */
+.gpa-card {
+  border-radius: 16px;
+  padding: 20px 16px;
+  text-align: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.gpa-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gpa-card:hover::before { opacity: 1; }
+
+.gpa-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+/* SGPA Card */
+.gpa-card.sgpa {
+  background: var(--gpa-bg);
+  border: 2px solid var(--gpa-border);
+}
+
+/* CGPA Card */
+.gpa-card.cgpa {
+  background: var(--cgpa-bg);
+  border: 2px solid var(--cgpa-border);
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* GPA Values */
+.gpa-value {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  transition: all 0.3s ease;
+}
+
+.sgpa .gpa-value { color: var(--gpa-color); }
+.cgpa .gpa-value { color: var(--cgpa-color); }
+
+.gpa-card:hover .gpa-value {
+  transform: scale(1.1);
+}
+
+.gpa-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.sgpa .gpa-label { color: var(--gpa-color); }
+.cgpa .gpa-label { color: var(--cgpa-color); }
+
+/* GPA Box (compact horizontal) */
+.gpa-box {
+  background: var(--bg-elevated);
+  margin: 12px 20px 16px;
+  border-radius: 24px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  border: 1px solid var(--border);
+}
+
+.gpa-box:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.gpa-item {
+  text-align: center;
+  flex: 1;
+}
+
+.gpa-item .big {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary);
+  transition: all 0.3s ease;
+}
+
+.gpa-item:hover .big {
+  transform: scale(1.1);
+}
+
+.gpa-item .sm {
+  font-size: 10px;
+  color: var(--text-2);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* GPA Badge */
+.gpa-item .badge {
+  background: var(--success);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 40px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.gpa-item .badge:hover {
+  transform: scale(1.1);
+  box-shadow: var(--shadow-md);
+}
+
+/* GPA Progress Bar */
+.gpa-progress {
+  width: 100%;
+  height: 8px;
+  background: var(--border-light);
+  border-radius: 40px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.gpa-progress-fill {
+  height: 100%;
+  border-radius: 40px;
+  transition: width 0.8s ease;
+  background: linear-gradient(90deg, var(--success), var(--primary));
+}
+
+/* GPA Scale Display */
+.gpa-scale {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 20px;
+  font-size: 9px;
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+/* GPA Statistics */
+.gpa-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin: 0 20px 16px;
+}
+
+.gpa-stat-item {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.gpa-stat-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.gpa-stat-value {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.gpa-stat-label {
+  font-size: 9px;
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* GPA Warning States */
+.gpa-warning {
+  background: var(--warning-bg);
+  border: 1px solid var(--warning-border);
+  color: var(--warning);
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 20px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gpa-danger {
+  background: var(--danger-bg);
+  border: 1px solid var(--danger-border);
+  color: var(--danger);
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 20px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* GPA Success */
+.gpa-success {
+  background: var(--success-bg);
+  border: 1px solid var(--success-border);
+  color: var(--success);
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 20px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

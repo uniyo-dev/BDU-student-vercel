@@ -1,0 +1,108 @@
+/* Dashboard Styles */
+#page-dashboard { background: var(--body-bg); padding-bottom: 96px; }
+
+.dash-header {
+  background: linear-gradient(135deg,
+    var(--primary),
+    var(--primary-hover),
+    var(--primary-dark));
+  padding: 48px 20px 80px;
+  display: flex; flex-direction: column;
+}
+
+.dash-header-top {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.dash-brand { display: flex; align-items: center; gap: 12px; }
+
+.dash-brand-icon {
+  width: 42px; height: 42px; background: rgba(255,255,255,0.15);
+  border-radius: 12px; display: flex; align-items: center; justify-content: center;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+.dash-brand-icon svg { width: 22px; height: 22px; color: white; }
+
+.dash-brand-label { font-size: 11px; color: rgba(255,255,255,0.65); font-weight: 500; }
+.dash-brand-name { font-size: 14px; color: white; font-weight: 600; margin-top: 2px; }
+
+.dash-welcome-label { font-size: 14px; color: rgba(255,255,255,0.7); font-weight: 500; }
+.dash-welcome-name { font-size: 26px; color: white; font-weight: 800; line-height: 1.2; }
+
+.dash-content { padding: 0 16px; margin-top: -48px; }
+
+.dash-program-card {
+  display: flex; align-items: flex-start; gap: 12px;
+  background: var(--card-bg); border-radius: 18px; padding: 16px;
+  border: 1px solid var(--border-light); box-shadow: var(--shadow-md);
+  margin-bottom: 16px;
+}
+
+.dash-program-icon {
+  width: 36px; height: 36px; background: var(--info-bg); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.dash-program-icon svg { width: 18px; height: 18px; color: var(--primary-light); }
+
+.dash-program-title { font-size: 13px; font-weight: 700; color: var(--primary-light); }
+.dash-program-desc { font-size: 12px; color: var(--text-muted); margin-top: 4px; line-height: 1.5; }
+
+/* Stats */
+.stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+
+.stat-card {
+  background: var(--card-bg); border-radius: 18px; padding: 16px;
+  border: 1px solid var(--border-light); box-shadow: var(--shadow-md);
+}
+
+.stat-icon {
+  width: 34px; height: 34px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center; margin-bottom: 12px;
+}
+.stat-icon svg { width: 18px; height: 18px; }
+.stat-icon.green { background: var(--success-bg); color: var(--success); }
+.stat-icon.blue { background: var(--info-bg); color: var(--primary-light); }
+
+.stat-label { font-size: 11px; color: var(--text-muted); font-weight: 600; margin-bottom: 4px; }
+.stat-value { font-size: 26px; font-weight: 800; color: var(--text-1); font-variant-numeric: tabular-nums; }
+
+/* Student ID */
+.student-id-row {
+  display: flex; align-items: center; gap: 8px;
+  margin-bottom: 20px; padding: 0 4px;
+}
+.student-id-label { font-size: 11px; color: var(--text-muted); font-weight: 600; }
+.student-id-badge {
+  font-size: 11px; font-family: 'Courier New', monospace;
+  background: var(--bg-elevated); color: var(--text-2);
+  padding: 4px 10px; border-radius: 8px;
+  font-weight: 700; letter-spacing: 0.08em;
+}
+
+/* Quick Links */
+.section-title { font-size: 18px; font-weight: 700; color: var(--text-1); margin-bottom: 12px; padding: 0 4px; }
+
+.quick-link {
+  background: var(--card-bg); border-radius: 18px; padding: 16px;
+  display: flex; align-items: center; gap: 16px;
+  border: 1px solid var(--border-light); box-shadow: var(--shadow-sm);
+  cursor: pointer; transition: transform 0.15s;
+  width: 100%; text-align: left; margin-bottom: 12px;
+}
+.quick-link:hover { transform: scale(0.99); background: var(--bg-elevated); }
+.quick-link:active { transform: scale(0.98); }
+
+.quick-link-icon {
+  width: 44px; height: 44px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.quick-link-icon.indigo { background: var(--info-bg); color: var(--primary-light); }
+.quick-link-icon.amber { background: var(--warning-bg); color: var(--warning); }
+.quick-link-icon svg { width: 22px; height: 22px; }
+
+.quick-link-text h4 { font-size: 14px; font-weight: 700; color: var(--text-1); }
+.quick-link-text p { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+.quick-link-chevron { margin-left: auto; color: var(--border); }
+.quick-link-chevron svg { width: 20px; height: 20px; }

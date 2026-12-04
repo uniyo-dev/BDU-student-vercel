@@ -1,0 +1,135 @@
+/* ================================================================
+   BD Buddy — Dark Theme Overrides
+   Light theme (default) is in variables.css.
+
+   Two themes:
+     - Light  →  Royal Blue (#2563eb)
+     - Dark   →  Violet     (#6D28D9)
+   ================================================================ */
+
+[data-theme="dark"] {
+  /* ---------------- Backgrounds ---------------- */
+  --bg-body: #0B0F19;
+  --bg-card: #111827;
+  --bg-elevated: #1A2332;
+  --bg-hover: #1E293B;
+
+  /* ---------------- Text ---------------- */
+  --text-1: #F8FAFC;
+  --text-2: #E2E8F0;
+  --text-muted: #94A3B8;
+  --text-inverse: #0B0F19;
+
+  /* ---------------- Borders ---------------- */
+  --border: #1E293B;
+  --border-light: #1A2332;
+
+  /* ---------------- PRIMARY — Violet ---------------- */
+  --primary: #6D28D9;
+  --primary-hover: #7C3AED;
+  --primary-dark: #4C1D95;
+  --primary-light: #8B5CF6;
+  --primary-lighter: #A78BFA;
+
+  /* ---------------- Accent (gold) ---------------- */
+  --accent: #FCD34D;
+  --accent-dark: #F59E0B;
+
+  /* ---------------- Semantic ---------------- */
+  --success: #22C55E;
+  --success-bg: rgba(34, 197, 94, 0.15);
+  --success-border: rgba(34, 197, 94, 0.30);
+  --warning: #F59E0B;
+  --warning-bg: rgba(245, 158, 11, 0.15);
+  --warning-border: rgba(245, 158, 11, 0.30);
+  --danger: #EC4899;
+  --danger-bg: rgba(236, 72, 153, 0.15);
+  --danger-border: rgba(236, 72, 153, 0.30);
+  --info: #38BDF8;
+  --info-bg: rgba(56, 189, 248, 0.12);
+  --info-border: rgba(56, 189, 248, 0.30);
+
+  /* ---------------- GPA / CGPA ---------------- */
+  --gpa-color: #34D399;
+  --gpa-bg: rgba(52, 211, 153, 0.15);
+  --gpa-border: rgba(52, 211, 153, 0.30);
+  --cgpa-color: #60A5FA;
+  --cgpa-bg: rgba(96, 165, 250, 0.15);
+  --cgpa-border: rgba(96, 165, 250, 0.30);
+
+  /* ---------------- Semesters ---------------- */
+  --sem1-color: #60A5FA;  --sem1-bg: rgba(96, 165, 250, 0.15);  --sem1-border: rgba(96, 165, 250, 0.30);
+  --sem2-color: #A78BFA;  --sem2-bg: rgba(167, 139, 250, 0.15); --sem2-border: rgba(167, 139, 250, 0.30);
+  --sem3-color: #34D399;  --sem3-bg: rgba(52, 211, 153, 0.15);  --sem3-border: rgba(52, 211, 153, 0.30);
+  --sem4-color: #FBBF24;  --sem4-bg: rgba(251, 191, 36, 0.15);  --sem4-border: rgba(251, 191, 36, 0.30);
+
+  /* ---------------- Grades ---------------- */
+  --grade-A-bg: rgba(34, 197, 94, 0.15);    --grade-A-color: #4ADE80;
+  --grade-B-bg: rgba(96, 165, 250, 0.15);   --grade-B-color: #60A5FA;
+  --grade-C-bg: rgba(251, 191, 36, 0.15);   --grade-C-color: #FBBF24;
+  --grade-D-bg: rgba(245, 158, 11, 0.15);   --grade-D-color: #F59E0B;
+  --grade-F-bg: rgba(236, 72, 153, 0.15);   --grade-F-color: #F9A8D4;
+  --grade-P-bg: rgba(148, 163, 184, 0.15);  --grade-P-color: #94A3B8;
+
+  /* ---------------- Shadows ---------------- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.40);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.50);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.60);
+  --shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.70);
+
+  /* ---------------- Toggle button ---------------- */
+  --toggle-bg: rgba(255, 255, 255, 0.08);
+  --toggle-border: rgba(255, 255, 255, 0.15);
+  --toggle-color: #F8FAFC;
+}
+
+/* ================================================================
+   Base rules (apply to both themes)
+   ================================================================ */
+html { background: var(--bg-body); }
+
+body {
+  background: var(--bg-body);
+  color: var(--text-1);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* ================================================================
+   Theme toggle button
+   ================================================================ */
+.bd-theme-toggle {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--toggle-bg);
+  border: 1px solid var(--toggle-border);
+  color: var(--toggle-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+  font-family: inherit;
+  flex-shrink: 0;
+}
+.bd-theme-toggle:hover { transform: scale(1.05); }
+.bd-theme-toggle svg { display: block; }
+
+.bd-theme-toggle.bd-theme-toggle-floating {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.20);
+  border-color: rgba(255, 255, 255, 0.20);
+  color: #FFFFFF;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+[data-theme="light"] .bd-theme-toggle.bd-theme-toggle-floating {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(0, 0, 0, 0.08);
+  color: #0F172A;
+}

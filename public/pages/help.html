@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B0F19">
+    <meta name="description" content="BD Buddy Help — Frequently asked questions, troubleshooting, and support.">
+    <title>Help & FAQ — BD Buddy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="/css/shared/variables.css">
+<link rel="stylesheet" href="/css/shared/reset.css">
+<link rel="stylesheet" href="/css/shared/theme.css">
+<link rel="stylesheet" href="/css/shared/info-pages.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<button id="bd-theme-toggle" class="bd-theme-toggle bd-theme-toggle-floating" type="button" aria-label="Toggle theme"></button>
+
+
+    <a href="../index.html" class="back-btn">← Back</a>
+
+    <header class="header">
+        <span class="header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:48px;height:48px;display:block;margin:0 auto;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+        <h1 class="header-title">Help & FAQ</h1>
+        <p class="header-subtitle">Everything you need to know about BD Buddy</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search FAQs..." oninput="filterFAQs()">
+        </div>
+
+        <!-- Getting Started -->
+        <div class="category">
+            <h2 class="category-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;vertical-align:-3px;display:inline-block;margin-right:8px;"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>Getting Started</h2>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">What is BD Buddy?</div>
+                <div class="faq-answer">
+                    BD Buddy is an unofficial, student-built viewer for the Bahir Dar University student portal. It fetches your real academic data from <code>studentportal.bdu.edu.et</code> and presents it in a clean, fast, mobile-friendly interface.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">How do I log in?</div>
+                <div class="faq-answer">
+                    Use your <strong>official BDU credentials</strong> — the same username and password you use on <code>studentportal.bdu.edu.et</code>. No separate registration is required.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Is BD Buddy free?</div>
+                <div class="faq-answer">
+                    Yes, completely free. No ads, no subscriptions, no hidden fees. Built by a student for students.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Can I install it as an app?</div>
+                <div class="faq-answer">
+                    Yes! BD Buddy is a PWA (Progressive Web App).
+                    <ul>
+                        <li><strong>Android/Chrome:</strong> Tap the menu → "Add to Home screen"</li>
+                        <li><strong>iOS/Safari:</strong> Tap Share → "Add to Home Screen"</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Security & Privacy -->
+        <div class="category">
+            <h2 class="category-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;vertical-align:-3px;display:inline-block;margin-right:8px;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Security & Privacy</h2>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Is my password safe?</div>
+                <div class="faq-answer">
+                    Yes. Your password is forwarded <strong>directly to BDU's official portal</strong> for authentication. It is <strong>never stored</strong> on our servers, never logged, and never shared with anyone.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Do you store my grades?</div>
+                <div class="faq-answer">
+                    No. BD Buddy fetches your data on-demand and displays it in your browser. <strong>Nothing is cached</strong> on our servers, and your session data stays on your device.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Can BDU see that I'm using BD Buddy?</div>
+                <div class="faq-answer">
+                    BDU sees the same login attempt that it would see if you used the official portal directly. BD Buddy does not bypass any security — it uses the same authentication system.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Is BD Buddy affiliated with BDU?</div>
+                <div class="faq-answer">
+                    <strong>No.</strong> BD Buddy is an unofficial, student-built tool. It is not affiliated with, endorsed by, or operated by Bahir Dar University.
+                </div>
+            </div>
+        </div>
+
+        <!-- Using BD Buddy -->
+        <div class="category">
+            <h2 class="category-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;vertical-align:-3px;display:inline-block;margin-right:8px;"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>Using BD Buddy</h2>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Where is my GPA?</div>
+                <div class="faq-answer">
+                    After login, you'll see your <strong>CGPA</strong> and <strong>semester GPA</strong> on the main dashboard. A detailed grade breakdown (A+, A, B+, B, etc.) is also shown.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">How do I see my courses?</div>
+                <div class="faq-answer">
+                    Go to the <strong>Dashboard</strong> → your registered courses are listed by semester, with course codes, titles, credit hours, and letter grades.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Where are my placement results?</div>
+                <div class="faq-answer">
+                    Click <strong>Placement</strong> in the navigation. You'll see your department placement, priority ranking, and score breakdown.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Can I download my transcript?</div>
+                <div class="faq-answer">
+                    Yes! Open your <strong>Grade Report</strong> and switch to <strong>Cumulative</strong> mode — it contains all your courses across every semester, with a PDF download.
+                </div>
+            </div>
+        </div>
+
+        <!-- Troubleshooting -->
+        <div class="category">
+            <h2 class="category-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;vertical-align:-3px;display:inline-block;margin-right:8px;"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Troubleshooting</h2>
+
+            <div class="info-box tip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;vertical-align:-3px;display:inline-block;margin-right:6px;"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg><strong>Tip:</strong> Before reporting a bug, check if the same issue exists on the official portal at <code>studentportal.bdu.edu.et</code>. If yes, it's a BDU issue.
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Login isn't working. What should I do?</div>
+                <div class="faq-answer">
+                    Try this checklist:
+                    <ul>
+                        <li>Check your username and password on <code>studentportal.bdu.edu.et</code> first</li>
+                        <li>Make sure you have an active internet connection</li>
+                        <li>Clear your browser cache and try again</li>
+                        <li>Try a different browser (Chrome recommended)</li>
+                        <li>Wait 5 minutes — BDU's portal may be under heavy load</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">My data looks wrong or outdated</div>
+                <div class="faq-answer">
+                    BD Buddy fetches data live from BDU's portal. If it's wrong, BDU's portal is likely wrong too. <strong>Always trust the official portal</strong> if there's any discrepancy. Report the issue to BDU's registrar.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">The page won't load / blank screen</div>
+                <div class="faq-answer">
+                    Try:
+                    <ul>
+                        <li><strong>Refresh the page</strong> (pull down to refresh on mobile)</li>
+                        <li>Clear your browser cache</li>
+                        <li>Check your internet connection</li>
+                        <li>Close and reopen the app</li>
+                    </ul>
+                    If it still fails, the server may be restarting. Wait 1-2 minutes and try again.
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">I found a bug. How do I report it?</div>
+                <div class="faq-answer">
+                    Before reporting:
+                    <ul>
+                        <li>Check if it also happens at <code>studentportal.bdu.edu.et</code></li>
+                        <li>Note what you were doing when it happened</li>
+                        <li>Take a screenshot if possible</li>
+                    </ul>
+                    Then send it through the contact link below.
+                </div>
+            </div>
+        </div>
+
+        <!-- Coming Soon -->
+        <div class="category">
+            <h2 class="category-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px;vertical-align:-3px;display:inline-block;margin-right:8px;"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>Coming Soon</h2>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">What features are planned?</div>
+                <div class="faq-answer">
+                    <strong>Short term:</strong>
+                    <ul>
+                        <li>Grade report PDF export</li>
+                        
+                        <li>Academic calendar integration</li>
+                        <li>Multi-language support (Amharic)</li>
+                        <li>Offline mode</li>
+                    </ul>
+                    <strong>Long term:</strong>
+                    <ul>
+                        <li>GPA calculator</li>
+                        <li>Grade simulator</li>
+                        <li>Course planning tool</li>
+                        <li>Graduation requirement checker</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq">
+                <div class="faq-question" onclick="toggleFAQ(this)">Can I suggest a feature?</div>
+                <div class="faq-answer">
+                    Yes! Feature suggestions from students are welcome. Think about how it would help other BDU students, then describe how it would work. Use the contact link below.
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="contact-section">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px;vertical-align:-3px;display:inline-block;margin-right:6px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Still Need Help?</h3>
+            <p>Can't find your answer? Reach out to the developer</p>
+            <a href="/pages/contact.html" class="contact-btn">See Contact Info →</a>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        BD Buddy — Unofficial BDU Portal Viewer
+    </footer>
+
+    <script>
+        // Toggle FAQ open/closed
+        function toggleFAQ(element) {
+            const faq = element.parentElement;
+            faq.classList.toggle('open');
+        }
+
+        // Search filter
+        function filterFAQs() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const faqs = document.querySelectorAll('.faq');
+
+            faqs.forEach(faq => {
+                const text = faq.textContent.toLowerCase();
+                if (text.includes(query)) {
+                    faq.style.display = '';
+                } else {
+                    faq.style.display = 'none';
+                }
+            });
+        }
+
+        // Open first FAQ on load
+        document.addEventListener('DOMContentLoaded', function() {
+            const firstFAQ = document.querySelector('.faq');
+            if (firstFAQ) firstFAQ.classList.add('open');
+        });
+    </script>
+
+
+<!-- BD Buddy Footer Links -->
+<div class="bd-buddy-footer" style="margin-top:24px;padding:20px 16px 28px;border-top:1px solid #e2e8f0;text-align:center;font-size:12px;color:#64748b;">
+  <div style="margin-bottom:10px;">
+    <a href="/" style="color:#2563eb;text-decoration:none;margin:0 8px;font-weight:600;">Home</a>
+    <span style="color:#cbd5e1;">·</span>
+    <a href="/pages/about.html" style="color:#2563eb;text-decoration:none;margin:0 8px;font-weight:600;">About</a>
+    <span style="color:#cbd5e1;">·</span>
+    <a href="/pages/help.html" style="color:#2563eb;text-decoration:none;margin:0 8px;font-weight:600;">Help</a>
+    <span style="color:#cbd5e1;">·</span>
+    <a href="/pages/privacy.html" style="color:#2563eb;text-decoration:none;margin:0 8px;font-weight:600;">Privacy</a>
+    <span style="color:#cbd5e1;">·</span>
+    <a href="/pages/contact.html" style="color:#2563eb;text-decoration:none;margin:0 8px;font-weight:600;">Contact</a>
+    <span style="color:#cbd5e1;">·</span>
+    <a href="/pages/terms.html" style="color:#2563eb;text-decoration:none;margin:0 8px;font-weight:600;">Terms</a>
+  </div>
+  <div style="color:#94a3b8;font-size:11px;">
+    BD Buddy · Unofficial BDU Portal Viewer
+  </div>
+</div>
+
+    <script src="/js/shared/theme-toggle.js"></script>
+</body>
+</html>
