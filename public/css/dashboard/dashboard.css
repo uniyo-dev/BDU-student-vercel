@@ -108,20 +108,3 @@
 .quick-link-chevron svg { width: 20px; height: 20px; }
 
 
-/* === FIX: Restore missing card backgrounds === */
-.dash-program-card, .stat-card, .quick-link {
-  background-color: #ffffff !important;
-  border: 1px solid #e2e8f0 !important;
-  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03) !important;
-}
-/* Dark (Violet) Theme Override */
-[data-theme="dark"] .dash-program-card, 
-[data-theme="dark"] .stat-card, 
-[data-theme="dark"] .quick-link {
-  background-color: #1e1e2f !important;
-  border-color: #2d2d44 !important;
-}
-/* Fix text overlapping icon */
-.dash-program-card > div:last-child { min-width: 0; }
-.dash-program-desc { word-wrap: break-word !important; white-space: normal !important; }
-
